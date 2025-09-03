@@ -4,7 +4,7 @@ import java.util.Random;
 
 public class Main {
     public static void main(String[] args) {
-        int amountOfNumbers = 1000000;
+        int amountOfNumbers = 100;
 
         Random random = new Random();
         Double[] array = new Double[amountOfNumbers];
