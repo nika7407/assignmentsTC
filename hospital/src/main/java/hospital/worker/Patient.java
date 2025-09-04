@@ -1,11 +1,11 @@
-package hexlet.code.classes;
+package hospital.worker;
 
-import java.util.Date;
+import java.time.LocalDateTime;
 
 public class Patient extends Human {
 
     private String medicalId;
-    private Date commitDate;
+    private LocalDateTime commitDate;
     private int difficultyScale;
     private boolean dnr;
 
@@ -13,7 +13,7 @@ public class Patient extends Human {
                    String lastName,
                    int age, String email,
                    String medicalId,
-                   Date commitDate,
+                   LocalDateTime commitDate,
                    int difficultyScale, boolean dnr) {
         super(firstName, lastName, age, email);
         this.medicalId = medicalId;
@@ -26,7 +26,7 @@ public class Patient extends Human {
         this.medicalId = medicalId;
     }
 
-    public void setCommitDate(Date commitDate) {
+    public void setCommitDate(LocalDateTime commitDate) {
         this.commitDate = commitDate;
     }
 
@@ -46,7 +46,7 @@ public class Patient extends Human {
         return medicalId;
     }
 
-    public Date getCommitDate() {
+    public LocalDateTime getCommitDate() {
         return commitDate;
     }
 

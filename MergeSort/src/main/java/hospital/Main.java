@@ -1,4 +1,4 @@
-package hexlet.code;
+package hospital;
 
 import java.util.Random;
 

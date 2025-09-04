@@ -1,4 +1,4 @@
-package hexlet.code.classes;
+package hospital.worker;
 
 public class Human {
 

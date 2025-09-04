@@ -1,14 +1,18 @@
-package hexlet.code.classes;
+package hospital.administration;
 
-import java.util.Date;
+import hospital.worker.Doctor;
+import hospital.worker.Patient;
+
+import java.time.LocalDateTime;
 
 public class Appointment {
+
     private Patient patient;
     private Doctor doctor;
-    private Date date;
+    private LocalDateTime date;
     private boolean isFinished;
 
-    public Appointment(Patient patient, Doctor doctor, Date date, boolean isFinished) {
+    public Appointment(Patient patient, Doctor doctor, LocalDateTime date, boolean isFinished) {
         this.patient = patient;
         this.doctor = doctor;
         this.date = date;
@@ -31,11 +35,11 @@ public class Appointment {
         this.doctor = doctor;
     }
 
-    public Date getDate() {
+    public LocalDateTime getDate() {
         return date;
     }
 
-    public void setDate(Date date) {
+    public void setDate(LocalDateTime date) {
         this.date = date;
     }
 

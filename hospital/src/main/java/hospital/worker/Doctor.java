@@ -1,4 +1,6 @@
-package hexlet.code.classes;
+package hospital.worker;
+
+import hospital.building.Department;
 
 public class Doctor extends Human {
     private int expirienceYears;

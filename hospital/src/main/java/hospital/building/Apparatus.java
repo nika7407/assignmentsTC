@@ -1,4 +1,4 @@
-package hexlet.code.classes;
+package hospital.building;
 
 public class Apparatus {
     private String name;
